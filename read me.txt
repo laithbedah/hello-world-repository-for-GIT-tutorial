@@ -1,3 +1,8 @@
 This is for Git & Github practice
 updated!!
-This line to pull updated fiel
+This line to pull updated file 
+and this to revers the action 
+bu push it from the main to github
+by git add
+git comit
+git pull/gitpush
